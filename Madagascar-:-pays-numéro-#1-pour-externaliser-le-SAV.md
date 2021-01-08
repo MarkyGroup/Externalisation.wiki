@@ -1,0 +1,3 @@
+Avez-vous déjà pensé à externaliser le SAV à Madagascar? Maintenant que Madagascar dispose de toutes les nouvelles installations, c’est devenu une destination idéale pour externaliser le SAV. En fait, Madagascar a progressivement réussi à trouver une position favorable sur le marché international de l’externalisation étrangère. C’est pourquoi de nombreuses marques comme Amazon, SFR, Canal+ ont décidé d’y externaliser leur service client. En raison de ses nombreux avantages, le pays a tendance à sous-traiter les projets. Il a également la capacité de rivaliser avec les géants de cette industrie. 
+
+https://marky.mg/madagascar-pays-numero1-pour-externaliser-le-sav/
