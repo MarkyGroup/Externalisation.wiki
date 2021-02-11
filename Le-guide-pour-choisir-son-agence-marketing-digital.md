@@ -1,2 +1,2 @@
 Pensez-vous que la meilleure solution pour votre entreprise est de faire appel à une [Agence marketing Digital](https://marky.mg/le-guide-pour-choisir-son-agence-marketing-digital/)? Si vous pensez que vous pouvez gérer en interne et que vous avez les capacités nécessaires d’une agence marketing, vous pouvez ne pas envisager cette alternative.
-![Marky GROUP](https://i1.wp.com/marky.mg/wp-content/uploads/2021/01/Le-guide-pour-choisir-son-agence-marketing-digital-1.jpg?resize=1024%2C404&ssl=1)
+![Marky GROUP](https://marky.mg/wp-content/uploads/2021/01/Le-guide-pour-choisir-son-agence-marketing-digital-1.jpg)
