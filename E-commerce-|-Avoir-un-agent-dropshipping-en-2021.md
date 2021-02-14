@@ -1,0 +1,5 @@
+C’est nécessaire d’ avoir un agent en [dropshipping](https://marky.mg/pourquoi-faut-il-avoir-un-agent-en-dropshipping/)? Le [dropshipping](https://marky.mg/pourquoi-faut-il-avoir-un-agent-en-dropshipping/) fait référence à la vente de produits sans les stocker à la maison. Il s’agit en fait d’un service fournit par un fournisseur. Lorsqu'une grossiste vous offre un service de livraison directe, vous n’avez pas à vous inquiéter.
+
+Il vous suffit d’accepter les commandes des clients et de les transférer au fournisseur, et le fournisseur les livrera directement au client. Par conséquent, vous n’avez pas à vous soucier du stockage des produits. Après avoir confirmé très rapidement l’envoi, nous avons défini ce qu’est un agent en [dropshipping](https://marky.mg/pourquoi-faut-il-avoir-un-agent-en-dropshipping/).
+
+![Marky Group](file:///C:/Users/Sese/Desktop/Image%20compress%C3%A9e/E-commerce%20&%20Dropshipping%20France%20MARKY%20GROUP%20(195).jpg)
