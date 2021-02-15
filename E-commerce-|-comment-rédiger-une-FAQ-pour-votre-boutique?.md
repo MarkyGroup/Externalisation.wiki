@@ -1,2 +1,4 @@
 Avez-vous déjà songé à rédiger une [FAQ](https://marky.mg/rediger-une-faq-une-entreprise/) pour votre boutique en ligne? Après consultation avant d’acheter un produit ou un service, on découvre que la [FAQ](https://marky.mg/rediger-une-faq-une-entreprise/) est importante ( Foire Aux Questions ). Rédiger une [FAQ](https://marky.mg/rediger-une-faq-une-entreprise/) peut fournir aux clients des réponses à toutes les questions qu’ils peuvent rencontrer. Obtenir une réponse immédiate sans avoir à vous rendre au service des ventes. Cela qui leur donne plus de liberté pour choisir d’acheter chez vous. Les [FAQ](https://marky.mg/rediger-une-faq-une-entreprise/) sont d’autres outils utilisés pour fidéliser les clients. Il ne peut pas seulement fournir des services en face-à-face aux entreprises.
+
+
 ![Marky Group](file:///C:/Users/Sese/Desktop/Image%20compress%C3%A9e/E-commerce%20&%20Dropshipping%20France%20MARKY%20GROUP%20(74).jpg)
