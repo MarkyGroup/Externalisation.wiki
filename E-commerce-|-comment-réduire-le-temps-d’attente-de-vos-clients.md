@@ -1,0 +1,3 @@
+C’est important de réduire le temps d’attente de vos clients en [SAV](https://marky.mg/reduire-le-temps-dattente-de-vos-clients-en-sav/). En service après-vente, le temps c’est l’unité de mesure de la satisfaction client. Fournir une solution efficace et rapide pour la demande du client est le défi quotidien de chaque agent en service après-vente. Ainsi, un petit retard des techniciens sur le site d’intervention peut avoir un impact catastrophique sur la qualité de service et l’image du prestataire.
+
+![Marky Group](file:///C:/Users/Sese/Desktop/Image%20compress%C3%A9e/E-commerce%20&%20Dropshipping%20France%20MARKY%20GROUP%20(172).jpg)
